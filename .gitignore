@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+coverage/
+/uploads/
+.env*
+.npmrc
+*.pem
+*.key
+credentials*
+*.log
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
